@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "698742988500",
+    "project_id": "carofee-1a953",
+    "storage_bucket": "carofee-1a953.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:698742988500:android:2d2963bb28c40864082541",
+        "android_client_info": {
+          "package_name": "Carofee.com"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBruBCGsHcv4sTxY_DunHE3pgeWUFARntc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
